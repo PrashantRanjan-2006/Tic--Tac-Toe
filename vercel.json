@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/Tic-Tac-Toe-master/html/index.html" },
+    { "source": "/computer", "destination": "/Tic-Tac-Toe-master/html/computer.html" },
+    { "source": "/game", "destination": "/Tic-Tac-Toe-master/html/twoPlayer.html" },
+    { "source": "/multiplayer", "destination": "/Tic-Tac-Toe-master/html/multiplayer.html" },
+    { "source": "/style/:path*", "destination": "/Tic-Tac-Toe-master/html/assets/style/:path*" },
+    { "source": "/script/:path*", "destination": "/Tic-Tac-Toe-master/html/assets/script/:path*" },
+    { "source": "/img/:path*", "destination": "/Tic-Tac-Toe-master/html/assets/img/:path*" },
+    { "source": "/tune/:path*", "destination": "/Tic-Tac-Toe-master/html/assets/tune/:path*" }
+  ]
+}
